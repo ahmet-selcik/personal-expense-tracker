@@ -1,0 +1,10 @@
+# Ignore runtime/generated data
+expenses.txt
+budget.txt
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# PyCharm settings
+.idea/
